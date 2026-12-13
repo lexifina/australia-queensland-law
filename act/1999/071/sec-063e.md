@@ -1,0 +1,4 @@
+63E Contract may require reimbursement of scheme operator’s legal costs
+(1) This section applies in relation to an amount of legal expenses reasonably incurred by a scheme operator in entering into a contract under section 63A to purchase a former resident’s freehold property and completing the purchase.
+(2) The contract may include a term requiring the former resident to pay all or a stated part of the amount to the scheme operator on or after completion of the purchase (a reimbursement requirement).
+(3) If the tribunal is dealing with a retirement village dispute about the inclusion of a reimbursement requirement in a contract under section 63A, the tribunal must order that the contract include a reimbursement requirement, in the terms the tribunal considers just, unless the tribunal considers it would be unjust to do so.

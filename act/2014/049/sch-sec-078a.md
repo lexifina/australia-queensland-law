@@ -1,0 +1,3 @@
+78A Model terms and conditions for deemed standard connection contract for card-operated meter premises
+(1) A local instrument of this jurisdiction must set out the model terms and conditions that apply to a deemed standard connection contract for providing customer connection services for card-operated meter premises.
+(2) Subject to this Division, this Law applies to deemed standard connection contracts for providing customer connection services for card-operated meter premises as if a reference in this Law to the model terms and conditions for deemed standard connection contracts were a reference to the model terms and conditions set out in the local instrument.

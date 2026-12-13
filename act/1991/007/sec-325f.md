@@ -1,0 +1,2 @@
+325F Resignation
+An inspector may resign by signed notice given to the commissioner.

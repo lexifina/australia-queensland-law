@@ -1,0 +1,2 @@
+12B Grant of Crown land to the company
+The power conferred by the Land Act 1962 on the Governor in Council to grant in fee simple and Crown land within Queensland includes power, upon payment of such amount as the Governor in Council determines, to grant Crown land within the adjacent site to the company in fee simple and priority to and to the exclusion of all other persons, notwithstanding the provisions of the Land Act 1962.

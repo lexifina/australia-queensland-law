@@ -1,0 +1,2 @@
+15B Meaning of commercial fisher in control of a fishing operation
+The commercial fisher in control, of a fishing operation conducted in a commercial fishery under a primary commercial fishing licence, is the commercial fisher whom the holder of the licence has allowed, under the Fisheries (Commercial Fisheries) Regulation 2019, section 32, to act under the licence to take fish, or use a primary boat to take fish, in the fishery.

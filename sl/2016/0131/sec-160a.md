@@ -1,0 +1,2 @@
+160A Condition for amnesty for firearms and prescribed things
+For section 168B(1)(b) of the Act, it is a condition for a person who is surrendering a firearm or prescribed thing by taking it to an approved licensed dealer or police station that, unless the person has a reasonable excuse, the person must notify the approved licensed dealer or a police officer at the police station before taking it to the approved licensed dealer or police station.

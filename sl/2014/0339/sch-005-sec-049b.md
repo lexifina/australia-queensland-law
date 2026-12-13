@@ -1,0 +1,2 @@
+49B Particular requirement for retailers offering fixed term retail contracts
+If a retailer offers a customer a market retail contract that includes a term or condition in the contract for the payment of an early termination charge (however described) (an early termination charge clause), the retailer must also offer the customer a market retail contract that does not include an early termination charge clause.

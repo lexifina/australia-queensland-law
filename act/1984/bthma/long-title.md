@@ -1,0 +1,2 @@
+Long title
+An Act relating to the disposition of certain lands and the trades and labour hall erected thereon freed from the trusts to which they are subject and to apply the proceeds for the acquisition by the trustees of other lands to be held subject to the like trusts and for the building or buildings thereon to be used in part for a Brisbane trades hall in place of the firstmentioned hall and for related purposes

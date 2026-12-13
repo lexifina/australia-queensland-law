@@ -1,0 +1,5 @@
+64O Formation of Origin Energy’s large customer standard retail contract
+(1) Origin Energy’s large customer standard retail contract takes effect as a contract between the retailer and a large customer when the customer—
+(a) asks Origin Energy to provide customer retail services at premises under Origin Energy’s standing offer under section 64M; and
+(b) complies with the requirements specified in the Rules as pre-conditions to the formation of standard retail contracts applied to Origin Energy’s large customer standard retail contract or as otherwise prescribed under a local instrument of this jurisdiction.
+(2) Origin Energy can not decline to enter into the large customer standard retail contract if the customer makes the request and complies with the requirements referred to in subsection (1).

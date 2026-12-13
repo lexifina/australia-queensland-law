@@ -1,0 +1,2 @@
+102A Application of provisions
+Sections 102A to 102G apply to and in relation to a private complaint charging a person with an indictable offence, including an indictable offence a charge of which may be dealt with summarily, other than a private complaint charging a person with an offence of which injury to the person or property of the complainant is an element, and do not apply to or in relation to any other private complaint.

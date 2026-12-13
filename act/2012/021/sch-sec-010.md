@@ -1,0 +1,2 @@
+10 Interpretation generally
+Schedule 1 applies in relation to this Law.

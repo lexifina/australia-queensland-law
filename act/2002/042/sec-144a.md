@@ -1,0 +1,2 @@
+144A Inspector may take affidavits
+An inspector is authorised to take affidavits for any purpose relating or incidental to the exercise of his or her compliance powers.

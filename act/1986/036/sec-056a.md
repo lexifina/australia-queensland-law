@@ -1,0 +1,3 @@
+56A Amendment of application
+(1) The chief executive may, by written notice given to the applicant for a licence, allow the applicant to, within a stated reasonable time, amend an application being considered by the chief executive (the existing application) by giving the chief executive a new application that incorporates the amendments (the amended application).
+(2) If the applicant does not give the chief executive the amended application within the stated reasonable time, the chief executive may, in accordance with section 63, issue or refuse to issue the licence based on the existing application.

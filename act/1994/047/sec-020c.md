@@ -1,0 +1,3 @@
+20C Application of Act to leases of service stations
+(1) This Act does not apply to a retail shop lease for the carrying on of the business of a service station if the Competition and Consumer (Industry Codes—Oilcode) Regulation 2006 (Cwlth) applies to the carrying on of the business under a fuel re-selling agreement within the meaning of that regulation.
+(2) This Act (other than part 6) applies to a retail shop lease for the carrying on of the business of a service station, regardless of when the lease was entered into, if the Competition and Consumer (Industry Codes—Oilcode) Regulation 2006 (Cwlth) does not apply to the carrying on of the business under a fuel re-selling agreement within the meaning of that regulation.

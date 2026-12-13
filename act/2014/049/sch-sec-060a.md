@@ -1,0 +1,3 @@
+60A Model terms and conditions for standard retail contract for selling electricity using card-operated meter
+(1) A local instrument of this jurisdiction must set out the model terms and conditions that apply to standard retail contracts for selling electricity to a small customer using a card-operated meter.
+(2) Subject to this Division, this Law applies to standard retail contracts for selling electricity to a small customer using a card-operated meter as if a reference in this Law to the model terms and conditions for standard retail contracts were a reference to the model terms and conditions set out in the local instrument.

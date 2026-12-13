@@ -1,0 +1,2 @@
+Long title
+An Act to provide for the Queensland Integrity Commissioner and Office of the Queensland Integrity Commissioner, to facilitate the giving of advice to Ministers, chief executives and others on ethics or integrity issues, to ensure Ministers, chief executives and others appropriately manage conflicts of interest, and to regulate particular lobbying activities with government representatives and Opposition representatives including by a code of conduct, a training course and directives

@@ -1,0 +1,2 @@
+4B Reference to books, accounts etc. of trustee in partnership
+In this Act, any reference to books, accounts, records, securities, trust accounts or practice or business of or in relation to a trustee who carries on practice or business in partnership shall be read and construed as a reference to books, accounts, records, securities, trust accounts or practice or business (as the case requires) of or in relation to the partnership.

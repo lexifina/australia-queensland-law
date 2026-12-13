@@ -1,0 +1,2 @@
+335B Court may grant relief from liability
+If in any proceedings under this Law in which a person, other than a body corporate, may be liable for an offence or a civil penalty it appears to the Court that the person acted honestly and reasonably and, having regard to all the circumstances of the case, ought fairly to be excused, the Court may relieve the person either wholly or partly from liability on such terms as the Court thinks fit.

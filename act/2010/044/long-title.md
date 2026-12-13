@@ -1,0 +1,2 @@
+Long title
+An Act to provide for matters ancillary to the referral of matters by the Personal Property Securities (Commonwealth Powers) Act 2009 to the Parliament of the Commonwealth, to repeal the Bills of Sale and Other Instruments Act 1955, the Liens on Crops of Sugar Cane Act 1931 and the Motor Vehicles and Boats Securities Act 1986, to amend the Cooperatives Act 1997 and to make consequential amendments to the legislation mentioned in chapter 4

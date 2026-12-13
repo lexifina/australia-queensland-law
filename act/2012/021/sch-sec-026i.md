@@ -1,0 +1,3 @@
+26I Alternative verdicts
+(1) In proceedings for an offence under section 26F, if the court is not satisfied the offence is proven, but is satisfied the person committed an offence under section 26G or 26H, the court may find the person guilty of the offence under section 26G or 26H, and the person is liable to punishment accordingly.
+(2) In proceedings for an offence under section 26G, if the court is not satisfied the offence is proven, but is satisfied the person committed an offence under section 26H, the court may find the person guilty of the offence under section 26H, and the person is liable to punishment accordingly.

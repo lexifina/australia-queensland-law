@@ -1,0 +1,3 @@
+263I Email or fax address
+(1) A relevant party for a complaint may, as well as advising the relevant party’s address for service, also advise an email address or fax number for the relevant party.
+(2) If a relevant party for a complaint, in advising an address for service, has also advised an email address or fax number and has stated a preference for the use of the email address or fax number for the service of documents, a document to be given to the relevant party in relation to the complaint may be, but is not required to be, given to the relevant party by using the email address or fax number.

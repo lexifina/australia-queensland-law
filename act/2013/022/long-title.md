@@ -1,0 +1,2 @@
+Long title
+An Act to change the law relating to succession to the Crown, to validate certain marriages made void by the Royal Marriages Act 1772 of Great Britain, to repeal that Act so far as it is part of the law of the State, to request the Parliament of the Commonwealth to enact under section 51(xxxviii) of the Constitution of the Commonwealth an Act in the terms, or substantially in the terms, set out in schedule 1, and to make consequential amendments to other legislation

@@ -1,0 +1,2 @@
+25B No assignment of entitlement by contracted party
+An assignment by the contracted party of an entitlement of the party to an amount held in trust for a project trust is of no effect.

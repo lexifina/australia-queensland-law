@@ -1,0 +1,20 @@
+9.1 Trustee Fee
+The Trustee shall be entitled to a fee from each Member by way of remuneration for acting as trustee under this Deed which shall be amounts determined and paid in the manner set out in Part 1 of the Third Schedule in respect of each Member. In addition to this remuneration the Trustee shall be entitled to be indemnified and to be reimbursed out of the income of the Trust, or if the income is insufficient out of the Trust Fund, for all costs, charges and expenses (whether direct or indirect) which it may reasonably and properly incur in the operation and administration of the Trust, the Register and the Trust Fund including, without limiting the generality of the foregoing, such costs, charges and expenses as are set out in Part 2 of the Third Schedule.’.
+15 In the Third Schedule, insert after the heading “TRUSTEE FEE” the following words—
+Part 1
+The Trustee shall be entitled to a fee by way of remuneration from each Member payable out of the income of the Trust or if that is insufficient out of the Trust Fund which shall be deducted from the relevant Member’s Account if sufficient or from any amount which may otherwise be credited to that Member’s Account from time to time which fee shall accrue on a daily basis and shall be payable monthly in arrears at the end of each month calculated as follows—
+Member’s Account dollar amount as at the end of each month | | Schedule of Rates %
+More than: | Up to and including: |
+— $ 5,000,000 $ 10,000,000 $ 20,000,000 $ 50,000,000 $ 100,000,000 $ 250,000,000 | $ 5,000,000 $ 10,000,000 $ 20,000,000 $ 50,000,000 $ 100,000,000 $ 250,000,000 — | Such initial schedule of rates as agreed between the Treasurer of the State of Queensland and the Trustee to apply as from and including 1 July, 1991 until amended in accordance with this Schedule
+or such other dollar amounts or rates or both as may be agreed between the Trustee and individual Members or potential Members from time to time as being applicable to that Member in place of the dollar amounts or rates or both in this Schedule.
+Any of the dollar amounts or any rates or both may be amended by the Trustee at any time by three (3) months’ notice in writing to all of the Members or the relevant Members as the case may require.
+The Trustee shall be entitled to such other fees in addition to or in substitution for existing fees as it shall agree with any Member or Members, or advise to all of the Members at least three (3) months’ prior to such fees taking effect, from time to time including, without limitation, fees in relation to withdrawal of Members.
+Part 2
+16 In Part 2 of the Third Schedule—
+(a) omit all words from and including the words “a fee by way of” to and including the words “not in excess of,”;
+(b) omit all words from and including paragraph (g) to the end of the Schedule and substitute—
+(g)the costs of any supplemental deed or of appointing a new or additional Trustee;
+(h) the costs of convening meetings of Members, printing of reports and communications to Members and postage and distribution of the same to the Members or any other person required by law or this Deed;
+(i) costs of insurances, government charges, registration fees and costs incurred for day to day operation, ownership, care and cleaning of Authorised Investments;
+(j) disbursements, foreign exchange and currency charges, stamp duty, banking charges, costs, duties and taxes howsoever incurred related to the borrowing or raising of money, bank accounts, the receipt, transfer or payment of money, the giving and discharging of securities and cheques and any financial institutions duties and similar imposts; and
+(k) all rates, taxes, charges, assessments and impositions whatsoever (whether parliamentary, municipal or otherwise and whether assessed, charged or imposed by or under Federal, State or Territory law or by Federal, State, Territory or local authorities and whether on a capital or revenue value or any other basis) which may be or are assessed, charged or imposed in respect of the Trust Fund or any part thereof or payable by the Trustee in respect of the Trust.

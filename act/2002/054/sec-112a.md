@@ -1,0 +1,9 @@
+112A Definitions for pt 6A
+In this part—
+application for approval means an application for approval of a proposed assessment scheme under section 112C.
+application for renewal means an application for renewal of the approval of an assessment scheme under section 112D.
+application for variation means an application for variation of an assessment scheme under section 112E.
+area of engineering ...
+assessment entity ...
+assessment scheme ...
+suitable for approval see section 112B.

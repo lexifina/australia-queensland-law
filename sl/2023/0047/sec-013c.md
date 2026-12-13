@@ -1,0 +1,3 @@
+13C Frequency for employer contributions relating to non-full pay period during relevant parental leave period
+(1) This section applies if the employee is a core government employee or the employee’s chosen fund is the scheme.
+(2) For sections 7(1) and 9(1), the required frequency for the payment of contributions by a relevant unit under section 13B is taken to be within 1 month after the end of a pay period in which the salary, superannuable salary or qualifying earnings of the employee would have been paid to the employee if the employee were on parental leave on full pay or long service leave on full pay as mentioned in section 13B(2).

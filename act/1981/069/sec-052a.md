@@ -1,0 +1,2 @@
+52A Liability of executors for waste
+Where a personal representative in his or her own wrong wastes or converts to his or her own use any part of the estate of the deceased person and dies, his or her personal representative shall to the extent of the available assets of the defaulter be liable and chargeable in respect of such waste or conversion in the same manner as the defaulter would have been if living.

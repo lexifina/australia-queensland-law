@@ -1,0 +1,2 @@
+32F What if a concurrent wrongdoer is proved to have engaged in misleading or deceptive conduct under the Fair Trading Act
+Despite sections 31 and 32A, a concurrent wrongdoer in a proceeding in relation to an apportionable claim who contravenes the Australian Consumer Law (Queensland), section 18 is severally liable for the damages awarded against any other concurrent wrongdoer to the apportionable claim.

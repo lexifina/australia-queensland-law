@@ -1,0 +1,2 @@
+3B Assumption of liabilities and obligations relating to property vested under s 3A
+Upon the vesting in the board, under section 3A of property that is affected by any mortgage, charge, encumbrance, lien, lease, agreement or other transaction the board shall, by virtue of such vesting, assume all liabilities and obligations had by the trustees or by any person on behalf of grand lodge under any such mortgage, charge, encumbrance, lien, lease, agreement or other transaction and the trustees or such person shall thereupon cease to have such liabilities and obligations.

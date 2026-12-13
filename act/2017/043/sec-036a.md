@@ -1,0 +1,6 @@
+36A All retention amounts withheld to be released from retention trust account
+(1) This section applies if a contracted party becomes entitled to the release of a retention amount held in a retention trust.
+(2) The trustee must not release the retention amount other than by—
+(a) withdrawing the amount from the retention trust account; and
+(b) depositing the amount into the contracted party’s account at a financial institution.
+Maximum penalty—200 penalty units or 1 year’s imprisonment.

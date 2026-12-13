@@ -1,0 +1,2 @@
+228F Service provider may enter into agreements different from a standard OTSA
+Subject to section 83C, nothing in this Law is to be taken as preventing a transportation service provider from entering into an operational transportation service agreement with a transportation facility user or a prospective transportation facility user that is different to a standard OTSA prepared and published by the transportation service provider under section 228B.

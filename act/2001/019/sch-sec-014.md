@@ -1,0 +1,15 @@
+14 Adjacent areas
+(1) The adjacent area for New South Wales, Victoria, South Australia or Tasmania is so much of the area described in schedule 1 to the Offshore Petroleum and Greenhouse Gas Storage Act 2006 (Commonwealth) in relation to that State as is within the outer limits of the continental shelf and includes the space above and below that area.
+(2) The adjacent area for Queensland is—
+(a) so much of the area described in schedule 1 to the Offshore Petroleum and Greenhouse Gas Storage Act 2006 (Commonwealth) in relation to Queensland as is within the outer limits of the continental shelf; and
+(b) the Coral Sea area (within the meaning of section 8(2) of the Offshore Petroleum and Greenhouse Gas Storage Act 2006 (Commonwealth) other than the territorial sea within the Coral Sea area; and
+(c) the areas within the outer limits of the territorial sea adjacent to certain islands of Queensland as determined by proclamation on 4 February 1983 under section 7 of the Seas and Submerged Lands Act 1973 (Commonwealth); and
+(d) the space above and below the areas described in paragraphs (a), (b) and (c).
+(3) The adjacent area for Western Australia is—
+(a) so much of the area described in schedule 1 to the Offshore Petroleum and Greenhouse Gas Storage Act 2006 (Commonwealth) in relation to Western Australia as is within the outer limits of the continental shelf; and
+(b) the space above and below the area described in paragraph (a).
+(4) The adjacent area for the Northern Territory is—
+(a) so much of the area described in schedule 1 to the Offshore Petroleum and Greenhouse Gas Storage Act 2006 (Commonwealth) in relation to the Northern Territory as is within the outer limits of the continental shelf; and
+(b) the adjacent area for the Territory of Ashmore and Cartier Islands (within the meaning of section 8(1) of the Offshore Petroleum and Greenhouse Gas Storage Act 2006 (Commonwealth)) other than the territorial sea within that area; and
+(c) the space above and below the areas described in paragraphs (a) and (b).
+(5) However, the adjacent area for a State does not include any area inside the limits of any State or Territory.

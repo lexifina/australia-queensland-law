@@ -1,0 +1,6 @@
+Preamble
+WHEREAS by deed of grant from the Crown numbered 12528 all that piece or parcel of land in the State, situated in the county of Stanley, parish of North Brisbane, City of Brisbane, being allotment 1 of section 27A and more particularly described in the said deed of grant, was granted to John Douglas Richard Fitzgerald Phelan and the Reverend Bowyer Richard Shaw and the survivors and survivor of them for the appropriation thereof for Church of England purposes and for no other purposes whatsoever.
+And whereas the All Saints Church Lands Act 1924, conferred upon the then trustees of the said land and their successors in office certain powers of mortgaging the said land and of leasing or letting any buildings thereon.
+Schedule
+And whereas part described in the schedule to this Act of the said land (which part is called the All Saints Church lands), is now held under certificates of title numbers 302745 and 302746, by John Henry Hitchin, Frank Burgess and William Daniel and the survivors or survivor of them as trustees for Anglican Church purposes.
+And whereas it is desirable that the trustees of the All Saints Church lands should have with respect thereto the powers to sell, mortgage, lease and let herein conferred upon them.

@@ -1,0 +1,2 @@
+Long title
+An Act to provide for the administration of trust accounts held by agents regulated under the Debt Collectors (Field Agents and Collection Agents) Act 2014, the Motor Dealers and Chattel Auctioneers Act 2014 and the Property Occupations Act 2014, to establish a claim fund to compensate persons in particular circumstances for financial loss arising from dealings with agents, and for related purposes

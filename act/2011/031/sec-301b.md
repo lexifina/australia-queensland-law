@@ -1,0 +1,3 @@
+301B Validation of repeal of waste levy on 1 July 2012
+(1) It is declared that the amendments made by the Waste Reduction and Recycling Amendment Regulation (No. 1) 2012 to repeal the waste levy on 1 July 2012 are taken to be, and to always been, as valid as they would have been if the amendments had been made by this Act.
+(2) Despite anything else in this Act or any regulation made under this Act, for the period starting on 1 July 2012 and ending on the commencement of this section, no waste levy is or was payable by the operator of a levyable waste disposal site in relation to any type of waste.

@@ -1,0 +1,2 @@
+146K Application to prisons
+This part applies in relation to a building that is, or that is treated as part of, a prison for the purposes of the Corrective Services Act 2006, but an authorised fire officer is not competent to exercise a power conferred by sections 149K to 149V in relation to such a building without the consent of the person in charge of the prison within the meaning of the Corrective Services Act 2006.

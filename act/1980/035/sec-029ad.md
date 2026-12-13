@@ -1,0 +1,8 @@
+29AD Court’s jurisdiction for section 29AA offence
+(1) Despite any other law, a court has jurisdiction to—
+(a) hear and decide a charge of a section 29AA offence if the court has jurisdiction to hear and decide a charge of the prescribed offence or significant offence that is the subject of the section 29AA offence; or
+(b) try a person charged with a section 29AA offence if the court has jurisdiction to try the person for a charge of the prescribed offence or significant offence that is the subject of the section 29AA offence; or
+(c) hear and decide a charge of a section 29AA offence, or try a person charged with a section 29AA offence, if the court has dealt with the prescribed offence or significant offence that is the subject of the section 29AA offence.
+(2) To remove any doubt, it is declared that if a Magistrates Court is to hear and decide a charge of a prescribed offence or significant offence that is the subject of a section 29AA offence, the court has jurisdiction to hear and decide the section 29AA offence whether or not the charge of the section 29AA offence and the prescribed offence or significant offence are joined in the same complaint.
+(3) If a Magistrates Court hears and decides a charge of a section 29AA offence summarily under subsection (1), the court has jurisdiction despite the time that has elapsed from the time when the matter of complaint of the charge arose.
+(4) Subject to this Act, the provisions of an Act in relation to hearing and deciding a charge of a prescribed offence or significant offence that is the subject of a section 29AA offence apply to a proceeding for a charge of the section 29AA offence as if the offence were the prescribed offence or significant offence.

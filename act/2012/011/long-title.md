@@ -1,0 +1,2 @@
+Long title
+An Act to adopt the National Vocational Education and Training Regulator Act 2011 (Cwlth) and the National Vocational Education and Training Regulator (Transitional Provisions) Act 2011 (Cwlth), and to refer certain matters relating to the regulation of vocational education and training to the Parliament of the Commonwealth, for the purposes of section 51(xxxvii) of the Commonwealth Constitution

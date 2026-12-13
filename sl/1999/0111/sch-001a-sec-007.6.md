@@ -1,0 +1,7 @@
+7.6 Objection to release of liquidator—form 13
+(1) A creditor or contributory of a company who wishes to object to the release of the liquidator of the company must, within 21 days after the date of service of the interlocutory application seeking release—
+(a) file—
+(i) a notice of objection in form 13; and
+(ii) if appropriate, an affidavit stating any facts relied on; and
+(b) serve a copy of the notice and the affidavit (if any) on the liquidator.
+(2) If the liquidator is served with a notice of objection by a creditor or contributory, the liquidator must, within 3 days after being served, serve on the creditor or contributory a copy of the affidavit supporting the interlocutory application.

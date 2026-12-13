@@ -1,0 +1,3 @@
+6 Claiming membership or endorsement
+(1) A supplier must not falsely claim to be a member of, or endorsed by, an organisation or association.
+(2) A supplier must take reasonable steps to ensure an employee of the supplier does not falsely claim to be a member of, or endorsed by, an organisation or association.

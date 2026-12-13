@@ -1,0 +1,6 @@
+657 Status of Regulator
+(1) The Regulator—
+(a) is a body corporate with perpetual succession; and
+(b) has a common seal; and
+(c) may sue and be sued in its corporate name.
+(2) The Regulator represents the State.

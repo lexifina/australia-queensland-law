@@ -1,0 +1,2 @@
+84D What is a 100% transfer farm-in agreement
+A 100% transfer farm-in agreement, for an exploration authority, is a deferred farm-in agreement or upfront farm-in agreement under which, on the completion of all the transfers of interests in the exploration authority that are proposed to be made by the farmor under the agreement, 100% of the interest in the exploration authority will be held by the farmee.

@@ -1,0 +1,2 @@
+Preamble
+Whereas by an Act of Parliament passed in the 10th year of the reign of His present Majesty intituled ‘An Act for the relief of His Majesty’s Roman Catholic Subjects’ all His Majesty’s subjects professing the Roman Catholic religion are relieved from all civil and military disabilities with certain specified exceptions and it is expedient to remove any doubt which may exist as to the application of the said Act to this colony.

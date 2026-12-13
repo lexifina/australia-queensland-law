@@ -1,0 +1,3 @@
+209CI Evidence given by individual in civil proceeding not admissible in criminal proceeding
+(1) Evidence of information given, or evidence of production of documents, by an individual is not admissible in a criminal proceeding for an offence against the individual if the individual previously gave the information or produced the documents in a civil proceeding against the individual for a contravention of section 209CE(1) (whether or not an order under section 209CF(2) was made).
+(2) However, subsection (1) does not apply to a criminal proceeding in relation to the falsity of evidence given by an individual in a civil proceeding for a contravention of section 209CE(1).

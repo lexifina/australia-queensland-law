@@ -1,0 +1,2 @@
+Long title
+An Act to establish the Queensland Protection Commissioner to protect the safety and wellbeing of children, young people and other vulnerable persons and for related purposes, to repeal the Family and Child Commission Act 2014, and to amend this Act, the Child Safe Organisations Act 2024, the Disability Services Act 2006, the Working with Children Check Act 2000 and the legislation mentioned in schedule 2 for particular purposes

@@ -1,0 +1,3 @@
+31ZA Lodgement or deposit of document in land registry or water allocations register
+(1) If an official version of a document is lodged or deposited in the land registry or water allocations register, the registrar of titles under the Land Title Act 1994 or the registrar of water allocations under the Water Act 2000 may require the original physical version of the document to be given to the registrar for lodgement or depositing with the official version.
+(2) If a document made using counterparts is lodged or deposited in the land registry or water allocations register, each counterpart must be lodged or deposited.

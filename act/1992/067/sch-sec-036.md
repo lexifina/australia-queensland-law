@@ -1,0 +1,2 @@
+36 Residence or domicile
+Residence or domicile in a particular State is not to be a prerequisite for or a factor in entitlement to the grant, renewal or continuation of registration arising under this Part.

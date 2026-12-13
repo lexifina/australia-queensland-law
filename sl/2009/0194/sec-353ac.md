@@ -1,0 +1,3 @@
+353AC Evidence by certificate—Act, s 123C(3)
+(1) A certificate purporting to be signed by the chief executive stating that at a particular time a stated motor vehicle was or was not a booked hire vehicle, limousine or taxi under the Transport Operations (Passenger Transport) Act 1994 is evidence of the matter.
+(2) A certificate purporting to be signed by the chief executive or the commissioner stating that a document mentioned in section 267(4) was or was not given to the chief executive or commissioner, in relation to a camera-detected offence against section 264 or 264A within the period required under section 267(4), is evidence of the matter.

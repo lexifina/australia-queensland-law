@@ -1,0 +1,2 @@
+18A Effect of confirmation under part
+Under section 212(3) (Confirmation of ownership of natural resources, access to beaches etc.) of the Commonwealth Native Title Act, a confirmation under this part does not extinguish any native title rights and interests and does not affect any conferral of land or waters, or an interest in land or waters, under a law that confers benefits only on Aboriginal peoples or Torres Strait Islanders.

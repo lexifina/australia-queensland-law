@@ -1,0 +1,3 @@
+28BC Sunwater directed to undertake particular works—Act, s 100
+(1) Subsection (2) is a direction for section 100 of the Act.
+(2) Sunwater must undertake all parts of the project works that are not reserved works.

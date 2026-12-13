@@ -1,0 +1,7 @@
+20C Records on leasehold building units plan where there is common property
+(1) Despite the provisions of the Land Title Act 1994, the registrar of titles shall not record any easement of the description contained in section 23(1)(a) or (b) (whether or not the easement was created after the commencement of this Act or under section 23) in the register for the lease of a lot the subject of the leasehold building units plan concerned, but shall record the easement on the leasehold building units plan, and any such easement shall affect any such lot to the extent that it is capable of affecting that lot and as if it were recorded by the registrar of titles in the register for the lease of that lot.
+(new)
+(2) Any mortgage, estate or interest or caveat recorded in the register for the lease of a lot the subject of a leasehold building units plan need not be recorded on the leasehold building units plan for the lease of the common property, but any such mortgage, estate or interest or caveat recorded in the register for the lease of a lot affects the beneficial interest of the lessee of that lot in the leasehold estate or interest in the common property in the manner provided in section 20D(1).
+(new)
+(3) On a leasehold estate in any common property being vested in, acquired by or divested from a body corporate for a leasehold building units plan, the registrar of titles shall make such recordings on the leasehold building units plan with respect to the leasehold estate so vested, acquired or divested as the registrar of titles considers appropriate.
+(new)

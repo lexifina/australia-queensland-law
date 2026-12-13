@@ -1,0 +1,4 @@
+123J Addition of group member
+(1) This section applies if, during the capped expenditure period for an election, a person becomes a candidate who is a member of a group of candidates under section 42 or 43.
+(2) For this division, electoral expenditure previously incurred by the person during the capped expenditure period is taken to have been incurred by the person as a member of the group of candidates for the election.
+(3) This section applies subject to sections 123H(3) and 123K(3).

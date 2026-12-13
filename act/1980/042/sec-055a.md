@@ -1,0 +1,4 @@
+55A Original proprietor to pay for damage policy insurance in first year
+(1) In respect of a plan registered on or after the commencement of the Building Units and Group Titles Act Amendment Act 1988, section 51 the premiums payable in respect of insurances effected by a body corporate pursuant to section 55 and covering the period of 1 year commencing on the date of registration of the plan shall be paid by the original proprietor.
+(2) A body corporate that pays any premium payable by the original proprietor under subsection (1) may recover the amount of the premium from the original proprietor in any court of competent jurisdiction as a debt due and owing to it.
+(3) Nothing in this section shall prevent an agreement for the sale of a lot by an original proprietor providing for the payment by the purchaser of an amount determined in respect of an amount paid by the original proprietor under subsection (1) in accordance with the terms of the agreement.

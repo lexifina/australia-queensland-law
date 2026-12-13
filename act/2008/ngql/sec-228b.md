@@ -1,0 +1,6 @@
+228B Transportation service provider to publish standard OTSA
+(1) A transportation service provider for a transportation facility must, in accordance with the Rules, prepare and publish on its website a form of operational transportation agreement in respect of the transportation facility that complies with the applicable requirements of the Rules and the Operational Transportation Service Code (a standard OTSA) unless—
+(a) the provider is exempted from the requirement under this section to prepare and publish a standard OTSA in respect of that transportation facility by or under the Rules; or
+(b) the provider is exempted by the AER from the requirement under this section in respect of that transportation facility by or under this Law or the Rules.
+(2) A transportation service provider for a transportation facility in respect of which a standard OTSA must be prepared and published under this section must, where required by the Rules or the Operational Transportation Service Code, prepare and publish on its website an amended standard OTSA in respect of the transportation facility.
+(3) A transportation service provider for a transportation facility may, where permitted by the Rules or the Operational Transportation Service Code, prepare and publish on its website an amended standard OTSA in respect of the transportation facility.

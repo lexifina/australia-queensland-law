@@ -1,0 +1,6 @@
+102E Further proceedings on a dismissed or struck out complaint prohibited
+(1) If there is made, upon an application made under section 102C(1) or upon an appeal from a decision therein duly instituted under section 102D, an order having the effect that a private complaint be dismissed or if a magistrate orders that a private complaint be struck out pursuant to section 102C(2A), the complaint shall be taken to be dismissed at the time when the order takes effect as prescribed by subsection (2) or, as the case may be, shall be taken to be struck out, and no further proceedings shall be had upon a private complaint charging the same offence by the same defendant.
+(2) An order referred to in subsection (1) having the effect that a private complaint be dismissed—
+(a) if it be that of a magistrate and no appeal is duly instituted under section 102D—shall take effect upon the expiration of the time limited by that section for instituting an appeal; or
+(b) if it be that of a magistrate and an appeal is duly instituted under section 102D—shall abide the determination of the appeal or, as the case may be, shall take effect upon the appeal being struck out, whichever event occurs; or
+(c) if it be that of a judge of the Supreme Court—shall take effect according to the rules of the Supreme Court.

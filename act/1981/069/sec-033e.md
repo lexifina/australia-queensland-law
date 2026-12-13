@@ -1,0 +1,3 @@
+33E When a will takes effect
+(1) A will takes effect, in relation to the property disposed of by the will, as if it had been executed immediately before the testator’s death.
+(2) Subsection (1) does not apply if a contrary intention appears in the will.

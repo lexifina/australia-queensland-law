@@ -1,0 +1,2 @@
+104B Individual disqualified under former section 53A before commencement
+An individual disqualified before the commencement under former section 53A from being a registrant, or continuing to be a registrant, for the period mentioned in former section 53A(4) or (5) is taken to be disqualified under new section 49 from being a registered lobbyist, or continuing to be a registered lobbyist, for the period mentioned in new section 49(4) or (5).

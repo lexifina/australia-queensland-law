@@ -1,0 +1,2 @@
+25A Notification to local government on extinguishment of plan
+Upon extinguishment of a plan, the registrar of titles shall forthwith furnish to the local government a notification in writing of the extinguishment in the approved form which shall include a statement of the undivided share in the land comprised in the extinguished plan to which each proprietor is entitled as a tenant in common with the other proprietors.

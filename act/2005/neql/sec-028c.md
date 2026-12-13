@@ -1,0 +1,4 @@
+28C Meaning of general regulatory information order
+A general regulatory information order is an order made by the AER in accordance with this Division that requires each regulated network service provider of a specified class, or each related provider of a specified class, to do either or both of the following:
+(a) provide to the AER the information specified in the order;
+(b) prepare, maintain or keep information specified in the notice in a manner and form specified in the order.

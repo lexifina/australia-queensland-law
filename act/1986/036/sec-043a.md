@@ -1,0 +1,13 @@
+43A Definitions
+In this part—
+authorised officer ...
+chief executive for health ...
+controlled substance ...
+controlled thing means a thing specified in the Drugs Misuse Regulation 1987, schedule 8B.
+executive officer, of a corporation, means a person who is concerned with, or takes part in, the corporation’s management, whether or not the person is a director or the person’s position is given the name of executive officer.
+obstruct includes hinder, resist and attempt to obstruct.
+official identity card ...
+prescribed documents means the documents prescribed by regulation mentioned in section 43D(1).
+register means the register mentioned in section 43D(1)(c).
+relevant transaction see section 43C.
+supply means give, distribute, sell or supply.

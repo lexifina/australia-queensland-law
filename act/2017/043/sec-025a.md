@@ -1,0 +1,2 @@
+25A Limited liability of contracting party
+Nothing in this part creates or supports a right of action against the contracting party for a contract by a subcontractor, or the contracted party, as a beneficiary of a project trust for the contract.

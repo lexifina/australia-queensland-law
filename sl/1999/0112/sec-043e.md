@@ -1,0 +1,2 @@
+43E Disposal of application for disclosure obligation direction
+The court may dispose of an application for a disclosure obligation direction without requiring the parties to the proceeding to attend before the court, and without oral submissions being made, unless the applicant has, in the applicant’s communication, or the respondent has, in the respondent’s response, stated that the party wishes to make an oral submission in relation to the application.

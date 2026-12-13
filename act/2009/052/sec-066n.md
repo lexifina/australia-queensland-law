@@ -1,0 +1,5 @@
+66N Updating lobbying register
+(1) If the integrity commissioner receives a notice under section 65 relating to a change in the recorded particulars of a registered lobbyist, the integrity commissioner must update the lobbying register to reflect the change as soon as practicable after receiving the notice.
+(2) If the integrity commissioner becomes aware that a registered lobbyist is disqualified under section 49 from being a registered lobbyist, or continuing to be a registered lobbyist, the integrity commissioner must immediately remove from the lobbying register the individual’s name as a registered lobbyist.
+(3) If the integrity commissioner receives a notice under section 66A that an individual who is a registered lobbyist intends to perform a substantial role in an election campaign, the integrity commissioner must immediately remove from the lobbying register the individual’s name as a registered lobbyist.
+(4) If the integrity commissioner cancels or suspends an entity’s registration as a lobbyist under part 9, the integrity commissioner must immediately update the lobbying register to reflect the cancellation or suspension.

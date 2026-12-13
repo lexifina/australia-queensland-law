@@ -1,0 +1,2 @@
+10A Information for notice about particular withdrawals from project trust account—Act, s 23A
+For section 23A(2) of the Act, the information stated in schedule 1AA, part 4 for the notice is prescribed.

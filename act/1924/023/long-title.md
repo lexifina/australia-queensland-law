@@ -1,0 +1,2 @@
+Long title
+An Act to enable the trustees of the land comprised in certificate of title number 138235, being allotment 1 of section 27A, county of Stanley, parish of North Brisbane, in the City of Brisbane, granted upon trust for the appropriation thereof for Church of England purposes, to mortgage the said land or part thereof, and to apply the proceeds to the making of permanent improvements thereon; and for other consequential purposes

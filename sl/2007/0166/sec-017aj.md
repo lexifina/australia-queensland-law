@@ -1,0 +1,3 @@
+17AJ Refusal to accept a deposit or purchase
+(1) A lottery operator may refuse to accept a deposit of funds to, or the purchase of a lottery ticket with funds from, a player account, if the lottery operator reasonably believes the account is being, has been, or is about to be used in contravention of a law of a State or the Commonwealth.
+(2) A lottery operator must refuse to accept a deposit of funds to, or the purchase of a lottery ticket with funds from, a restricted player’s player account, if the lottery operator reasonably believes it will not be able to authenticate the player’s identity or verify the player’s age under section 17AC.

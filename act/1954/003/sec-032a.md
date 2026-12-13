@@ -1,0 +1,2 @@
+32A Definitions to be read in context
+Definitions in or applicable to an Act apply except so far as the context or subject matter otherwise indicates or requires.

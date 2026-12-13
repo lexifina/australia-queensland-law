@@ -1,0 +1,2 @@
+60B Administrator not required to keep proceeds and property separate
+Section 60A does not require an administrator for an adult who has sold, mortgaged, charged, disposed of, or otherwise dealt with, the adult’s property under the powers given to the administrator, to keep any surplus money or other property arising from the sale, mortgage, charge, disposition or other dealing separate from other property of the adult.

@@ -1,0 +1,3 @@
+74A Abrogation of privilege against self-incrimination
+(1) A person is not excused from answering a question or producing a document or thing under this division on the ground the answer to the question or the document or thing may tend to incriminate the person or expose the person to a penalty.
+(2) However, the answer to a question or a document or thing given by an individual, and other evidence directly or indirectly derived from the answer, document or thing, is not admissible as evidence against the individual in civil or criminal proceedings other than proceedings arising out of the false or misleading nature of the answer, document or thing.

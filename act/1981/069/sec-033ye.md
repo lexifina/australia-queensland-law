@@ -1,0 +1,2 @@
+33YE Application of Act to international wills
+To avoid doubt, it is declared that the provisions of this Act that apply to wills extend to international wills.

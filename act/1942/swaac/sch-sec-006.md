@@ -1,0 +1,2 @@
+6 Powers of Dominion Parliaments in relation to Courts of Admiralty
+Without prejudice to the generality of sections 1 to 5, section 4 of the Colonial Courts of Admiralty Act 1890 (which require certain laws to be reserved for the signification of Her Majesty’s pleasure or to contain a suspending clause), and so much of section 7 of that Act as requires the approval of Her Majesty in Council to any rules of court for regulating the practice and procedure of a colonial court of admiralty, shall cease to have effect in any Dominion as from the commencement of this Act.

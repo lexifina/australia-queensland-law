@@ -1,0 +1,14 @@
+28K Form and content of regulatory information instrument
+(1) A regulatory information instrument—
+(a) must specify the information required to be—
+(i) provided to the AER;
+(ii) prepared, maintained or kept in the particular manner and form specified in the instrument; and
+(b) may specify the manner and form in which the information described in the instrument is required to be—
+(i) provided to the AER;
+(ii) prepared, maintained or kept; and
+(c) must state the reasons of the AER for requiring the information described in the instrument to be—
+(i) provided to the AER;
+(ii) prepared, maintained or kept in the particular manner and form specified in the instrument; and
+(d) in the case of an instrument requiring information to be provided to the AER, must specify when the information must be provided.
+(2) In the case of a regulatory information notice, the notice must name the regulated network service provider or the related provider to whom it applies.
+(3) In the case of a general regulatory information order, the order must specify the class of regulated network service provider, or related provider, to whom the order applies.

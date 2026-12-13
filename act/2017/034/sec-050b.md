@@ -1,0 +1,2 @@
+50B Purpose of part
+The purpose of this part is to enable a party who has a right to require or request another party to participate in a non-binding alternative dispute resolution process (an ADR), under particular provisions of the Mineral and Energy Resources (Common Provisions) Act 2014, the Mineral Resources Act 1989 and the Water Act 2000, to apply to the land access ombudsman to conduct the ADR.

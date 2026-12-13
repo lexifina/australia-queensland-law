@@ -1,0 +1,2 @@
+4A References to moneys received by a trustee
+In this Act any reference to moneys received by a trustee shall be deemed to include a reference to moneys received in the course of or in connection with the practice, or carrying on of business, by any partner of that trustee or by any of his or her or the firm’s clerks or employees or by any trustee with whom he or she or the firm shares the remuneration of any practice or business.

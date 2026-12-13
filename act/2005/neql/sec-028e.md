@@ -1,0 +1,2 @@
+28E Division does not limit operation of information gathering powers under Division 3
+This Division does not limit the operation of Division 3.

@@ -1,0 +1,3 @@
+122G Crossing supervisor may surrender authority
+(1) A crossing supervisor who fails to give a notice required by section 122F(2)(c) does not commit an offence if, as soon as practicable after the requirement arises, the crossing supervisor gives the chief executive written notice that the crossing supervisor will immediately stop acting as a crossing supervisor.
+(2) If a crossing supervisor gives the chief executive a notice under subsection (1), the crossing supervisor’s authority to perform a role under an authorised scheme is taken to be cancelled on the day the notice is given to the chief executive.

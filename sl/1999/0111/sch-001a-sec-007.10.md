@@ -1,0 +1,2 @@
+7.10 Powers delegated to liquidator by the court (Corporations Act, s 488)
+Subject to the Corporations Act, the Corporations Regulations, these rules, and any order of the court, the powers and duties conferred or imposed on the court by the Corporations Act, part 5.4B in respect of the matters mentioned in the Corporations Act, section 488(1) may be exercised or performed by a liquidator appointed by the court as an officer of the court and subject to the control of the court.

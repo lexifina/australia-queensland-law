@@ -1,0 +1,3 @@
+Preamble
+Whereas certain legal difficulties exist which have created doubts and caused delays in relation to certain Commonwealth legislation, and to certain regulations made thereunder, particularly in relation to the legislation enacted, and regulations made, for securing the public safety and defence of the Commonwealth, and for the more effectual prosecution of the war in which His Majesty the King is engaged.
+And whereas those legal difficulties will be removed by the adoption by the Parliament of the Commonwealth of sections 2 to 6 of the Statute of Westminster 1931, and by making such adoption have effect as from the commencement of the war between His Majesty the King and Germany.

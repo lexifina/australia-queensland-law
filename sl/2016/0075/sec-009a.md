@@ -1,0 +1,2 @@
+9A Code of practice for management and control of Panama disease tropical race 4—Act, s 104(1)
+The document called the ‘Code of Practice for the Management and Control of Panama disease tropical race 4 on Infested Property in Queensland’, version 2 is made as a code of practice for minimising biosecurity risks associated with dealing with, and controlling the spread of biosecurity matter by, carriers of Panama disease tropical race 4.

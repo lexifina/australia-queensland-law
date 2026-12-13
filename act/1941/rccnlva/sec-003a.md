@@ -1,0 +1,3 @@
+3A Vesting of certain lands in the Roman Catholic Trust Corporation for the Diocese of Cairns
+(1) The estate in fee simple in the lands set out and described in schedule 4 and the improvements thereon are hereby divested from the persons who at the passing of this Act are the registered proprietors and shall be conveyed and transferred to and vest in and it is hereby declared always have on and from the issue of the letters patent referred to in section 3 been vested in The Roman Catholic Trust Corporation for the Diocese of Cairns completely freed and discharged from the trusts (if any) under which the same are then held.
+(2) The provisions of this Act shall apply in relation to the lands set out and described in schedule 4 as if schedule 4 were part of schedule 1.

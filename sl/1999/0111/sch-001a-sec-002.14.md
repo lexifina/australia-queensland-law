@@ -1,0 +1,2 @@
+2.14 Inquiry in relation to corporation’s debts etc.
+The court may direct an inquiry in relation to the debts, claims or liabilities, or a class of debts, claims or liabilities, of or affecting a corporation to which a proceeding relates.

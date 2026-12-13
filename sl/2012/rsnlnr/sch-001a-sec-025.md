@@ -1,0 +1,4 @@
+25 Collisions and near hits
+A collision or near hit (that is not a Category A or a Category B notifiable occurrence)—
+(a) between a train and a vehicle (other than a train); or
+(b) between a train and a person.

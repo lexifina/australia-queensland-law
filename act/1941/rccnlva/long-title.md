@@ -1,0 +1,2 @@
+Long title
+An Act to enable the vesting of certain real and personal property in a body corporate to be constituted pursuant to the Religious Educational and Charitable Institutions Act 1861 and the Religious, Educational, and Charitable Institutions Act 1861 Amendment Act 1895 in the name and style of ‘The Roman Catholic Trust Corporation for the Diocese of Cairns’ and in a body corporate constituted under the firstmentioned Act under the name and style of ‘The Vicar Provincial of the Order of the Hermits of Saint Augustine in Queensland’ and for other purposes

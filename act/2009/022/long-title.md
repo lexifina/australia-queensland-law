@@ -1,0 +1,2 @@
+Long title
+An Act to amend and repeal the Fuel Subsidy Act 1997 and for related purposes, to make consequential amendments of other Acts as stated in the schedule, and to amend the Casino Control Act 1982, Duties Act 2001, First Home Owner Grant Act 2000, Gaming Machine Act 1991, Land Tax Act 1915, Pay-roll Tax Act 1971, Revenue and Other Legislation Amendment Act (No. 2) 2008 and Statistical Returns Act 1896 for particular purposes

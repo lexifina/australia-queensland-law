@@ -1,0 +1,2 @@
+10D Information for notice of retention trust—Act, s 40
+For section 40(2)(c) of the Act, the information stated in schedule 1AA, part 7 is prescribed.

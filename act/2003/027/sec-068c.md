@@ -1,0 +1,2 @@
+68C Local government self-insurer’s liability for injury to councillors
+If a local government self-insurer’s licence covers councillors, the only liability the self-insurer has under the licence in relation to a councillor is the liability to pay the compensation to which a councillor is entitled under section 68B for the total of the accrued, continuing, future and contingent liabilities for all injuries sustained, during the period of the licence, by the councillor in the circumstances mentioned in section 68B.

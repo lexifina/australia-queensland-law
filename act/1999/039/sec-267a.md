@@ -1,0 +1,3 @@
+267A Applying for injunction
+(1) The CEO or chief inspector may apply to the District Court for an injunction under this part.
+(2) An injunction under this part may be granted by the District Court against a person at any time.

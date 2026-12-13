@@ -1,0 +1,5 @@
+146B Off-site emergency plans
+(1) In any case in which the commissioner has power to give a person a notice requiring information concerning any dangerous goods, the commissioner may by notice in writing require the person, within the time specified in the notice, to prepare and lodge with the commissioner a plan relating to those dangerous goods (an off-site emergency plan).
+(2) A notice may be given to a person under subsection (1) whether or not a notice has been given under section 146A or, where a notice has been given under that section, whether or not the person has complied with the notice.
+(3) A person required by notice given under subsection (1) to prepare and lodge an off-site emergency plan is referred to in this part as the person responsible for the plan.
+(4) An off-site emergency plan must provide for measures to be taken in preparation for a hazardous materials emergency or upon a hazardous materials emergency occurring so that danger that may thereby arise to any person who or property that is outside the premises to which the plan relates or to the environment is avoided or limited.

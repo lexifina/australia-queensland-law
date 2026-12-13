@@ -1,0 +1,5 @@
+5A Form of oath of allegiance
+(1) On and after the coming into operation of this Act and without prejudice to the provisions of any Act requiring the taking of a further oath of allegiance upon the demise of Her Majesty, there shall be substituted for the oath of allegiance prescribed by section 1, and for any oath of allegiance prescribed under any Act, other than the Constitution of Queensland 2001, an oath of allegiance in the following form—
+‘I, , do sincerely promise and swear that I will be faithful and bear true allegiance to Her Majesty, Queen Elizabeth the Second, as lawful Sovereign of the United Kingdom, Australia, and her other Realms and Territories, and to Her Heirs and Successors, according to law.
+So Help Me God!’.
+(2) In the case of the demise of Her Majesty (whom may God long preserve) the name of Her Majesty’s successor according to law for the time being shall be substituted in the form of oath of allegiance prescribed by subsection (1) instead of the name of Her Majesty.

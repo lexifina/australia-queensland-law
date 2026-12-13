@@ -1,0 +1,3 @@
+93ZF Privilege—property particulars order
+(1) A person directed under a property particulars order to give a statement to the commission is not excused from giving the statement or including particulars in the statement on the ground that the statement or particulars may tend to incriminate the person or make the person liable to a forfeiture or penalty.
+(2) If a person gives a statement to the commission under a property particulars order, the statement is not admissible against the person in any criminal proceeding other than a proceeding about the false or misleading nature of the statement.

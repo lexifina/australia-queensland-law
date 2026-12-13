@@ -1,0 +1,3 @@
+53ZB Transitional and validation provisions
+(1) If, on the commencement of this division, corresponding provisions to this division have not been enacted by another jurisdiction, the responsible Minister for that jurisdiction for the purposes of this division is the Minister of that jurisdiction with portfolio responsibility for health.
+(2) Any thing done by a Minister of the Commonwealth or of a State before the commencement of this division that would have been validly done if this division, and the corresponding provisions of other jurisdictions, had been in force at the time is taken to have been validly done.

@@ -1,0 +1,2 @@
+1AB Commencement
+This Act commences on a day to be fixed by proclamation.

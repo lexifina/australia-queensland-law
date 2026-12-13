@@ -1,0 +1,2 @@
+679 Defects in appointment of members
+A decision of the Board is not invalidated by any defect or irregularity in the appointment of any member of the Board.

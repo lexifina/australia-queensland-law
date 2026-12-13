@@ -1,0 +1,3 @@
+8A Alternative handler may be accompanied by primary handler and certified guide, hearing and assistance dog
+(1) Despite any other Act, an alternative handler may, in a place of accommodation, public place or public passenger vehicle, be accompanied by a primary handler and the primary handler’s certified guide, hearing or assistance dog for which the alternative handler has a handler’s identity card.
+(2) Also, an alternative handler who is accompanied by a primary handler and dog under subsection (1) does not commit an offence merely by taking the dog into a place of accommodation, public place or public passenger vehicle.

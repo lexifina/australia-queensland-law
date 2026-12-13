@@ -1,0 +1,3 @@
+10A AER may conduct investigations into breaches or possible breaches of NEL not investigated by NECA
+(1) Despite anything to the contrary in this Schedule, the AER may, on and from the new commencement day, conduct an investigation into a breach or possible breach of the National Electricity Code.
+(2) In conducting an investigation referred to in subclause (1), the AER has all the functions, and may exercise all the powers, NECA had under the old National Electricity Law and National Electricity Code to conduct an investigation into a breach or possible breach of the National Electricity Code.

@@ -1,0 +1,5 @@
+28P Exemptions from compliance with general regulatory information order
+(1) The AER may exempt a person, or a class of person, from complying with section 28O—
+(a) unconditionally or on specified conditions; or
+(b) wholly or to the extent as is specified in the exemption.
+(2) An exemption under this section must be in writing.

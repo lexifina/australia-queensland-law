@@ -1,0 +1,3 @@
+5AA.2 Parliament’s intention
+(1) It is Parliament’s intention that relevant information about a person that is obtained by the commissioner under this part is to be used only for assessing the person’s suitability to be, or continue to be, engaged by the service.
+(2) However, it is not Parliament’s intention to prevent the commissioner using information obtained under this part that discloses the commission of an offence, or is, or leads to, the discovery of evidence of the commission of an offence, for an investigation into the offence and any proceeding started or facilitated because of the investigation.

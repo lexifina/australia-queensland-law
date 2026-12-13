@@ -1,0 +1,4 @@
+1 At the end of regulation 1.1.5
+Add:
+Note 1: | The Tobacco Plain Packaging Act 2011 and these Regulations were temporarily exempted from the operation of the Trans-Tasman Mutual Recognition Act 1997 under section 46 of that Act and section 109 of the Tobacco Plain Packaging Act 2011. The temporary exemption operated from 1 October 2012 until the commencement of the Trans-Tasman Mutual Recognition Legislation Amendment (Tobacco Plain Packaging) Regulation 2013.
+Note 2: | The Tobacco Plain Packaging Act 2011 and these Regulations are permanently exempted from the operation of the Trans-Tasman Mutual Recognition Act 1997 under subsection 4(2) and section 45 of that Act, and clause 3 to Part 2 of Schedule 2 to that Act. The permanent exemption began on the commencement of the Trans-Tasman Mutual Recognition Legislation Amendment (Tobacco Plain Packaging) Regulation 2013.

@@ -1,0 +1,3 @@
+53K Referring application or matter
+(1) If a judicial registrar considers it would be proper for an application or matter mentioned in section 53I to be dealt with by a Magistrates Court as constituted by a magistrate, the judicial registrar must refer the application or matter to a Magistrates Court as constituted by a magistrate.
+(2) If a judicial registrar is empowered to hear and decide an application mentioned in section 53J(1)(c), (d) or (e) and, after hearing the application, the judicial registrar does not decide to grant it, the judicial registrar must, without deciding the application, refer it to a Magistrates Court as constituted by a magistrate.

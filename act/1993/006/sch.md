@@ -1,0 +1,13 @@
+Schedule Metes and bounds description
+section 4 (definition site)
+Starting at a point on the south-eastern bank of Ross River at its intersection with the extended south-western boundary of Lot 141 on R.P. 728211 on a bearing of 331º30'
+• then south-easterly on a bearing of 151º30' to the north-west corner of Lot 141 on R.P. 728211
+• then south-easterly along the south-western boundaries of Lots 141 to 151 on R.P. 728211 on bearings of 151º30' for a distance of 44.87m, on a bearing of 137º08'10'' for a distance of 36.57m, on a bearing of 155º for a distance of 145.0m respectively to the south-western corner of Lot 151 on R.P. 728211
+• then easterly on a bearing of 89º15'20'' for a distance of 38.835m along the southern boundary of Lots 151 and 152 on R.P. 728211 to the intersection of the north-western corner of Lot 164 on R.P. 728210
+• then southerly on a bearing of 179º15'18'' for a distance of 16.531m and south-easterly on a bearing of 123º30'30'' for a distance of 30.0m along the western and south-western boundaries of Lot 164 on R.P. 728210 to its intersection with the north-western alignment of Verhoeven Drive
+• then southerly on a bearing of 159º15'45'' for a distance of 30.805m to the south-eastern alignment of Verhoeven Drive and its intersection with the western corner of Lot 165 on R.P. 728210
+• then south-easterly and north-easterly along the south-western and south-eastern boundaries of Lot 165 on R.P. 728210 on bearings of 123º30'30'' for a distance of 30.0m and a bearing of 33º30'30'' for a distance of 20.0m respectively to the western corner of Lot 173 on R.P. 728210
+• then south-easterly along the south-western boundaries of Lots 173 and 174 on R.P. 728210 on a bearing of 116º58'20'' for a distance of 70.46m then continuing on that bearing of 116º58'20'' to the south-eastern alignment of Angus Smith Drive and a point on the north-western boundary of Lot 33 on R.P. 737878
+• then south-westerly, north-westerly, northerly, westerly and south-westerly along the south-eastern, western, southern and south-eastern boundary of Angus Smith Drive to the intersection of that alignment and the southern boundary of Lot 197 on E.P. 1220 the above alignment of Angus Smith Drive also being the boundaries of Lot 33 on R.P. 737878, Lot 6 on R.P. 723278, Lots 1 and 2 on R.P. 731591 and the southern and south-eastern boundaries of the road dividing Lot 106 on E.P. 1150, and Lots 148 and 197 on E.P. 1220
+• then westerly along the southern boundary of Lot 197 on E.P. 1220 to the bank of Ross River
+• then by that bank downstream in the directions of northerly, north-easterly, easterly, south-easterly and north-easterly respectively to the point of commencement enclosing an area of about 245ha.
