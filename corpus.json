@@ -1,1 +1,12 @@
-{"publisher": "Office of the Queensland Parliamentary Counsel, State of Queensland", "name": "Queensland", "code": "AU-QLD", "language": "en", "acts": 981, "history": "current-only", "checked_on": "2026-12-13", "source": "https://www.legislation.qld.gov.au"}
+{
+ "corpus": "au/queensland/acts",
+ "path": "australia/queensland/acts",
+ "publisher": "Office of the Queensland Parliamentary Counsel, State of Queensland",
+ "name": "Queensland",
+ "code": "AU-QLD",
+ "language": "en",
+ "acts": 981,
+ "history": "current-only",
+ "checked_on": "2026-12-13",
+ "source": "https://www.legislation.qld.gov.au"
+}
